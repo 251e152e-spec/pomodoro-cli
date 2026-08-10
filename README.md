@@ -51,9 +51,11 @@ pomodoro history --limit 10
 [uv](https://github.com/astral-sh/uv) を利用します。
 
 ```bash
+pip install uv
 uv venv .venv
 . .venv/bin/activate
 uv pip install -e ".[dev]"
+pytest
 ```
 
 ## テストの実行方法（開発者向け）
